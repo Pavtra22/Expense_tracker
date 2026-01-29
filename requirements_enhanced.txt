@@ -1,0 +1,51 @@
+# Core Framework
+streamlit>=1.28.0
+pandas>=2.0.0
+numpy>=1.24.0
+
+# Data Visualization
+plotly>=5.17.0
+matplotlib>=3.8.0
+seaborn>=0.13.0
+
+# Database and Performance
+sqlalchemy>=2.0.0
+
+# AI & Machine Learning
+scikit-learn>=1.3.0
+textblob>=0.17.0
+
+# Multi-Currency Support
+forex-python>=1.1.0
+requests>=2.31.0
+
+# Date and Time Utilities
+python-dateutil>=2.8.0
+
+# Security and Encryption (Optional)
+cryptography>=41.0.0
+
+# Development and Testing (Optional)
+pytest>=7.4.0
+black>=23.9.0
+
+# Mobile & PWA Support (Optional)
+streamlit-option-menu>=0.3.0
+
+# Receipt Processing & OCR (Optional)
+# pytesseract>=0.3.10
+# Pillow>=10.1.0
+# opencv-python>=4.8.0
+
+# Advanced Features (Optional)
+# streamlit-authenticator>=0.2.3  # For user authentication
+# streamlit-elements>=0.1.0  # For advanced UI components
+# streamlit-aggrid>=0.3.4  # For advanced data grids
+# streamlit-chat>=0.1.1  # For chat features
+# streamlit-card>=3.0.0  # For card components
+# streamlit-lottie>=0.0.5  # For animations
+# streamlit-plotly-events>=0.0.6  # For interactive plots
+
+# Note: Install only what you need
+# Basic installation: pip install streamlit pandas numpy plotly matplotlib scikit-learn
+# Full installation: pip install -r requirements_enhanced.txt
